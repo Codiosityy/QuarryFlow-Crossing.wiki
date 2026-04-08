@@ -97,32 +97,32 @@ The Streamlit dashboard (`app/streamlit_app.py`) provides a visual interface to 
 
 This diagram maps the conceptual simulation components to their specific implementation classes and files.
 
-**Class and Module Map**
 
 ```mermaid
 classDiagram
-    class "RailwayCrossingSimulator" {
+    class RailwayCrossingSimulator {
         +step()
         +reset()
         +get_state_snapshot()
     }
-    class "HybridAdaptivePolicy" {
+    class HybridAdaptivePolicy {
         +decide(state)
         +surrogate: BootstrapSurrogateEnsemble
         +bandit: LinUCBResidual
     }
-    class "ScenarioConfig" {
+    class ScenarioConfig {
         +flow_rate
         +vehicle_mix
         +barrier_duration
     }
     
-    "RailwayCrossingSimulator" ..> "ScenarioConfig" : initialized by
-    "HybridAdaptivePolicy" ..> "RailwayCrossingSimulator" : controls
-    "RailwayCrossingSimulator" -- "src/quarryflow/simulator.py"
-    "HybridAdaptivePolicy" -- "src/quarryflow/policy.py"
-    "ScenarioConfig" -- "src/quarryflow/scenarios.py"
+    RailwayCrossingSimulator ..> ScenarioConfig : initialized by
+    HybridAdaptivePolicy ..> RailwayCrossingSimulator : controls
+    RailwayCrossingSimulator -- "src/quarryflow/simulator.py"
+    HybridAdaptivePolicy -- "src/quarryflow/policy.py"
+    ScenarioConfig -- "src/quarryflow/scenarios.py"
 ```
+
 
 **Sources:** [src/quarryflow/__init__.py:3-30](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/__init__.py#L3-L30) [Planning/plan.md:44-48](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1#L44-L48)
 
