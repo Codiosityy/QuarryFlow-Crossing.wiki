@@ -118,9 +118,9 @@ classDiagram
     
     RailwayCrossingSimulator ..> ScenarioConfig : initialized by
     HybridAdaptivePolicy ..> RailwayCrossingSimulator : controls
-    RailwayCrossingSimulator -- "src/quarryflow/simulator.py"
-    HybridAdaptivePolicy -- "src/quarryflow/policy.py"
-    ScenarioConfig -- "src/quarryflow/scenarios.py"
+    RailwayCrossingSimulator -- "src/quarryflow/simulator.py" : 
+    HybridAdaptivePolicy -- "src/quarryflow/policy.py" : 
+    ScenarioConfig -- "src/quarryflow/scenarios.py" : 
 ```
 
 
