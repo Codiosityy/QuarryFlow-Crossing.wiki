@@ -10,7 +10,7 @@ Relevant source files
   * [Planning/plan.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1)
   * [README.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1)
   * [requirements.txt](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/requirements.txt)
-  * [src/quarryflow/__init__.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/__init__.py)
+  * (src/quarryflow/__init__.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/__init__.py)
 
 
 
@@ -30,21 +30,18 @@ The following diagram illustrates how the core Python package `quarryflow` inter
 
 ```mermaid
 graph TD
-    subgraph "Application Layer"
-        [streamlit_app.py] -- "Visualizes" --> [RailwayCrossingSimulator]
-        [compare_policies.py] -- "Benchmarks" --> [RailwayCrossingSimulator]
+    subgraph NODE["Application Layer (streamlit_app.py)"] -- "Visualizes" --> [RailwayCrossingSimulator]
+        (compare_policies.py) -- "Benchmarks" --> [RailwayCrossingSimulator]
     end
 
-    subgraph "Control Layer (src/quarryflow/)"
-        [RailwayCrossingSimulator] -- "Requests Action" --> [HybridAdaptivePolicy]
+    subgraph NODE["Control Layer (src/quarryflow/) (RailwayCrossingSimulator)"] -- "Requests Action" --> [HybridAdaptivePolicy]
         [HybridAdaptivePolicy] -- "Uses" --> [BootstrapSurrogateEnsemble]
         [HybridAdaptivePolicy] -- "Uses" --> [LinUCBResidual]
     end
 
-    subgraph "Data & Training (scripts/)"
-        [generate_training_data.py] -- "Produces CSV" --> [artifacts/data/]
-        [train_hybrid_controller.py] -- "Trains" --> [BootstrapSurrogateEnsemble]
-        [train_hybrid_controller.py] -- "Saves" --> [artifacts/models/]
+    subgraph NODE["Data & Training (scripts/) (generate_training_data.py)"] -- "Produces CSV" --> [artifacts/data/]
+        (train_hybrid_controller.py) -- "Trains" --> [BootstrapSurrogateEnsemble]
+        (train_hybrid_controller.py) -- "Saves" --> [artifacts/models/]
     end
 
     [artifacts/models/] -- "Loads" --> [HybridAdaptivePolicy]
