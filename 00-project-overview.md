@@ -101,12 +101,21 @@ This diagram maps the conceptual simulation components to their specific impleme
 
 ```mermaid
 classDiagram
-    class "RailwayCrossingSimulator" {+step()\n+reset()\n+get_state_snapshot()}
+    class "RailwayCrossingSimulator" {
+        +step()
+        +reset()
+        +get_state_snapshot()
+    }
     class "HybridAdaptivePolicy" {
         +decide(state)
-        +surrogate: BootstrapSurrogateEnsemble\n+bandit: LinUCBResidual
+        +surrogate: BootstrapSurrogateEnsemble
+        +bandit: LinUCBResidual
     }
-    class "ScenarioConfig" {+flow_rate\n+vehicle_mix\n+barrier_duration}
+    class "ScenarioConfig" {
+        +flow_rate
+        +vehicle_mix
+        +barrier_duration
+    }
     
     "RailwayCrossingSimulator" ..> "ScenarioConfig" : initialized by
     "HybridAdaptivePolicy" ..> "RailwayCrossingSimulator" : controls
