@@ -1,10 +1,5 @@
 # Scenarios and ScenarioConfig
 
-Loading...
-
-
-# Scenarios and ScenarioConfig
-
 Relevant source files
 
   * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
@@ -149,3 +144,4 @@ end
 The following diagram bridges the high-level configuration to the specific behavioral specs defined in the engine.
 NODE["Config to Behavioral Specification Mapping"]
 **Sources:** [src/quarryflow/config.py:6-119](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py#L6-L119) [src/quarryflow/domain_types.py:12-37](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L12-L37) [src/quarryflow/scenarios.py:114-127](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py#L114-L127)
+

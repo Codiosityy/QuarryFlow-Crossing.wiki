@@ -1,10 +1,5 @@
 # Getting Started: Installation and Running the App
 
-Loading...
-
-
-# Getting Started: Installation and Running the App
-
 Relevant source files
 
   * [README.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1)
@@ -153,3 +148,4 @@ Directory| Description
 `tests/`| Unit and integration tests for simulation logic.  
   
 **Sources:** [README.md:15-22](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1#L15-L22)
+

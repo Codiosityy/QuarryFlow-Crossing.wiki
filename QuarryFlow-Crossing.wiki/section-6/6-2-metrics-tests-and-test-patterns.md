@@ -1,10 +1,5 @@
 # Metrics Tests and Test Patterns
 
-Loading...
-
-
-# Metrics Tests and Test Patterns
-
 Relevant source files
 
   * (src/quarryflow/metrics.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py)
@@ -103,3 +98,4 @@ The improvements are calculated such that a positive value always indicates a "b
   * **Increase Metrics** (Throughput): `(candidate - baseline) / baseline * 100.0` [src/quarryflow/metrics.py46](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L46-L46)
 NODE["Metric Transformation Logic"]
 Sources: [src/quarryflow/metrics.py:29-64](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L29-L64)
+

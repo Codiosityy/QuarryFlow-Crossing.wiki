@@ -1,10 +1,5 @@
 # Streamlit Dashboard
 
-Loading...
-
-
-# Streamlit Dashboard
-
 Relevant source files
 
   * (app/streamlit_app.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
@@ -122,3 +117,4 @@ The dashboard's visual identity is controlled by `app/style.css`. It overrides d
 For details on the CSS design system and custom components, see **[UI Styling System (6.3)](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/UI Styling System \(6.3\))**.
 
 **Sources:** [app/style.css:1-167](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css#L1-L167) [app/streamlit_app.py:38-40](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py#L38-L40) [app/streamlit_app.py:57-76](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py#L57-L76)
+

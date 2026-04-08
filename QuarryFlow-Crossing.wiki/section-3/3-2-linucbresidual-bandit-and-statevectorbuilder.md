@@ -1,10 +1,5 @@
 # LinUCBResidual Bandit and StateVectorBuilder
 
-Loading...
-
-
-# LinUCBResidual Bandit and StateVectorBuilder
-
 Relevant source files
 
   * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
@@ -137,3 +132,4 @@ This function reconstructs the objects from JSON. It uses the `from_dict` method
 
 
 **Sources:** [src/quarryflow/hybrid.py:161-174](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py#L161-L174) [src/quarryflow/hybrid.py:177-190](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py#L177-L190) [src/quarryflow/domain_types.py:205-210](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L205-L210)
+

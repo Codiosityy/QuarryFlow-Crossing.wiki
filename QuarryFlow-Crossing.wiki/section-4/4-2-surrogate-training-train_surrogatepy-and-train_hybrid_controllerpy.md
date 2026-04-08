@@ -1,10 +1,5 @@
 # Surrogate Training: train_surrogate.py and train_hybrid_controller.py
 
-Loading...
-
-
-# Surrogate Training: train_surrogate.py and train_hybrid_controller.py
-
 Relevant source files
 
   * (scripts/train_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
@@ -205,3 +200,4 @@ Function| File| Description
 
 
 **Sources:** [scripts/train_hybrid_controller.py:210-285](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py#L210-L285) [src/quarryflow/hybrid.py24](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py#L24-L24)
+

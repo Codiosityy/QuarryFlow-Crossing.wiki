@@ -1,10 +1,5 @@
 # AdaptivePolicy: Heuristic and Rollout Decision-Making
 
-Loading...
-
-
-# AdaptivePolicy: Heuristic and Rollout Decision-Making
-
 Relevant source files
 
   * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
@@ -135,3 +130,4 @@ classDiagram
 
 
 Sources: [src/quarryflow/domain_types.py:105-131](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L105-L131) [src/quarryflow/domain_types.py:164-174](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L164-L174) [src/quarryflow/domain_types.py:179-206](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L179-L206) [src/quarryflow/policy.py:63-98](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py#L63-L98)
+

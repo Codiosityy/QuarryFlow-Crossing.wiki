@@ -1,10 +1,5 @@
 # QuarryFlow Crossing — Project Overview
 
-Loading...
-
-
-# QuarryFlow Crossing — Project Overview
-
 Relevant source files
 
   * [Planning/plan.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1)
@@ -126,4 +121,5 @@ To begin working with the project, you must install the dependencies and prepare
 For a detailed step-by-step setup, see [Getting Started: Installation and Running the App](section-1/1-1-getting-started-installation-and-running-the-app.md). For an overview of where files are located, see [Repository Layout and Module Map](section-1/1-2-repository-layout-and-module-map.md).
 
 **Sources:** [README.md:24-40](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1#L24-L40) [requirements.txt:1-6](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/requirements.txt#L1-L6)
+
 

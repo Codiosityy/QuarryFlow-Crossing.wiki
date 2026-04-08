@@ -1,10 +1,5 @@
 # Evaluation and Benchmarking Scripts
 
-Loading...
-
-
-# Evaluation and Benchmarking Scripts
-
 Relevant source files
 
   * (scripts/compare_policies.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/compare_policies.py)
@@ -141,3 +136,4 @@ Script| Key Arguments| Primary Output
   * [scripts/evaluate_hybrid_controller.py:18-25](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py#L18-L25)
   * [scripts/compare_policies.py:17-24](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/compare_policies.py#L17-L24)
   * [scripts/run_baseline.py:24-28](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py#L24-L28)
+

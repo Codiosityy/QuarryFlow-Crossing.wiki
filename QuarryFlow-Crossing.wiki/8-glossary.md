@@ -1,10 +1,5 @@
 # Glossary
 
-Loading...
-
-
-# Glossary
-
 Relevant source files
 
   * [Planning/plan.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1)
@@ -150,3 +145,4 @@ Sources: [src/quarryflow/domain_types.py:40-48](https://github.com/Codiosityy/Qu
 
 
 Sources: [src/quarryflow/domain_types.py:43-47](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L43-L47) [src/quarryflow/behaviors.py:75-76](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/behaviors.py#L75-L76)
+

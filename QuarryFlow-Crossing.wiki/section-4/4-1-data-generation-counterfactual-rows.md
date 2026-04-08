@@ -1,10 +1,5 @@
 # Data Generation: Counterfactual Rows
 
-Loading...
-
-
-# Data Generation: Counterfactual Rows
-
 Relevant source files
 
   * (scripts/generate_training_data.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_training_data.py)
@@ -162,3 +157,4 @@ The `evaluate_horizon` method [src/quarryflow/simulator.py:102-159](https://gith
 
 
 Sources: [src/quarryflow/evaluation.py:43-47](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py#L43-L47) [src/quarryflow/simulator.py:102-159](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py#L102-L159)
+

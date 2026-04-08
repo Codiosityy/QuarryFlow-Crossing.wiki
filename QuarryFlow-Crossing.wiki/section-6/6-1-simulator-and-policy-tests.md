@@ -1,10 +1,5 @@
 # Simulator and Policy Tests
 
-Loading...
-
-
-# Simulator and Policy Tests
-
 Relevant source files
 
   * (tests/test_policy.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py)
@@ -130,3 +125,4 @@ Feature| File| Verification Method
 **Heuristic Logic**| `test_policy.py`| Check `AdaptivePolicy` action selection against `FakeSimulator` state.  
   
 Sources: [tests/test_simulator.py:1-70](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py#L1-L70) [tests/test_policy.py:1-56](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py#L1-L56)
+

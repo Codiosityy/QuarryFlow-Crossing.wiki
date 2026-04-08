@@ -1,10 +1,5 @@
 # Control Policies
 
-Loading...
-
-
-# Control Policies
-
 Relevant source files
 
   * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
@@ -132,3 +127,4 @@ Metric| Weight Attribute| Purpose
 **Wrong Side**| `wrong_side_weight` (6.0)| Penalize lane-splitting and counter-flow [src/quarryflow/domain_types.py186](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L186-L186)  
   
 Sources: [src/quarryflow/domain_types.py:180-203](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L180-L203) [src/quarryflow/policy.py:63-98](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py#L63-L98)
+

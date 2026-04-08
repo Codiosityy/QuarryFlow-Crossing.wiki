@@ -1,10 +1,5 @@
 # State Snapshots and Metrics
 
-Loading...
-
-
-# State Snapshots and Metrics
-
 Relevant source files
 
   * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
@@ -154,3 +149,4 @@ Class| Role| Location
 `SimulationResult`| Container for metrics, history, and decision traces.| [src/quarryflow/domain_types.py243](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L243-L243)  
   
 **Sources:** [src/quarryflow/domain_types.py:1-251](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L1-L251) [src/quarryflow/metrics.py:1-65](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L1-L65) [src/quarryflow/simulator.py:1-252](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py#L1-L252)
+

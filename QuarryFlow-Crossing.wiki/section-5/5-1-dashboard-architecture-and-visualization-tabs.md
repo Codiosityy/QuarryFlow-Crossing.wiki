@@ -1,10 +1,5 @@
 # Dashboard Architecture and Visualization Tabs
 
-Loading...
-
-
-# Dashboard Architecture and Visualization Tabs
-
 Relevant source files
 
   * (app/streamlit_app.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
@@ -143,3 +138,4 @@ Sources: [app/streamlit_app.py:38-101](https://github.com/Codiosityy/QuarryFlow-
 
 
 Sources: [app/streamlit_app.py:38-147](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py#L38-L147) [src/quarryflow/dashboard_data.py:1-133](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L1-L133)
+

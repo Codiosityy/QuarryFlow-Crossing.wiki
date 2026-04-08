@@ -1,10 +1,5 @@
 # Artifacts Directory and Persisted Outputs
 
-Loading...
-
-
-# Artifacts Directory and Persisted Outputs
-
 Relevant source files
 
   * (scripts/build_judge_packet.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
@@ -169,4 +164,5 @@ end
  
    E1 -.-> Reporter
 ```
+
 

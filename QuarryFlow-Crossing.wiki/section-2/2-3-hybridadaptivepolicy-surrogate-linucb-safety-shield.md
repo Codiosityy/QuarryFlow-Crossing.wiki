@@ -1,10 +1,5 @@
 # HybridAdaptivePolicy: Surrogate + LinUCB + Safety Shield
 
-Loading...
-
-
-# HybridAdaptivePolicy: Surrogate + LinUCB + Safety Shield
-
 Relevant source files
 
   * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
@@ -140,3 +135,4 @@ Function| Location| Description
 `StateVectorBuilder.build()`| `hybrid.py:64`| Maps a snapshot and action to the `FEATURE_COLUMNS` schema.  
   
 Sources: (src/quarryflow/policy.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py) (src/quarryflow/hybrid.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py)
+

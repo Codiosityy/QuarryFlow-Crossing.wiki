@@ -1,10 +1,5 @@
 # Vehicle and Driver Models
 
-Loading...
-
-
-# Vehicle and Driver Models
-
 Relevant source files
 
   * (src/quarryflow/behaviors.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/behaviors.py)
@@ -196,3 +191,4 @@ This diagram maps the influence of environment states on vehicle behavior functi
 
 
 **Sources:** [src/quarryflow/behaviors.py:60-152](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/behaviors.py#L60-L152) [src/quarryflow/domain_types.py:105-131](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L105-L131)
+

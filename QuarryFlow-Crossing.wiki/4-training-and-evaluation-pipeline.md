@@ -1,10 +1,5 @@
 # Training and Evaluation Pipeline
 
-Loading...
-
-
-# Training and Evaluation Pipeline
-
 Relevant source files
 
   * (scripts/evaluate_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
@@ -144,3 +139,4 @@ end
 
 
 **Sources:** [src/quarryflow/evaluation.py:49-54](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py#L49-L54) [src/quarryflow/evaluation.py:67-77](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py#L67-L77) [src/quarryflow/hybrid.py:8-12](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py#L8-L12)
+

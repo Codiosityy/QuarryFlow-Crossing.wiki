@@ -1,10 +1,5 @@
 # UI Styling System (style.css)
 
-Loading...
-
-
-# UI Styling System (style.css)
-
 Relevant source files
 
   * (app/style.css)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css)
@@ -154,3 +149,4 @@ Class| Key Attributes| Implementation
 `.tag-row`| `display: flex`, `gap: 0.5rem`| Flexbox container for horizontal chip alignment [app/style.css:59-63](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css#L59-L63)  
   
 **Sources:** [app/style.css:44-131](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css#L44-L131)
+

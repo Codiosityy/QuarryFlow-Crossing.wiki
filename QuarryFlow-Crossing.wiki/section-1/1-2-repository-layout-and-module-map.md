@@ -1,10 +1,5 @@
 # Repository Layout and Module Map
 
-Loading...
-
-
-# Repository Layout and Module Map
-
 Relevant source files
 
   * [Planning/plan.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1)
@@ -175,3 +170,4 @@ The `artifacts/` directory is the standard location for all generated files. Thi
 
 
 Sources: [README.md22](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1#L22-L22) [Planning/plan.md:42-52](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/Planning/plan.md?plain=1#L42-L52)
+

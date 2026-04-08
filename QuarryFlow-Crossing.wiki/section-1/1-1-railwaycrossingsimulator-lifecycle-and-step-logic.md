@@ -1,10 +1,5 @@
 # RailwayCrossingSimulator: Lifecycle and Step Logic
 
-Loading...
-
-
-# RailwayCrossingSimulator: Lifecycle and Step Logic
-
 Relevant source files
 
   * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
@@ -112,3 +107,4 @@ Metric| Code Entity| Calculation Logic
 **Risk**| `HorizonOutcome.occupancy_risk_horizon`| `max(snapshot.occupancy_risk)` over horizon  
   
 Sources: [src/quarryflow/simulator.py:102-159](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py#L102-L159) [src/quarryflow/domain_types.py:164-174](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L164-L174)
+

@@ -1,10 +1,5 @@
 # Machine Learning: Surrogate Models and Bandit Controller
 
-Loading...
-
-
-# Machine Learning: Surrogate Models and Bandit Controller
-
 Relevant source files
 
   * (src/quarryflow/hybrid.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py)
@@ -108,3 +103,4 @@ Category| Entities / Fields| Code Reference
 
 
 **Sources:** [src/quarryflow/hybrid.py:58-175](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/hybrid.py#L58-L175) [src/quarryflow/model.py:33-210](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/model.py#L33-L210)
+

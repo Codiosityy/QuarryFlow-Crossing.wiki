@@ -1,10 +1,5 @@
 # SurrogateModel and BootstrapSurrogateEnsemble
 
-Loading...
-
-
-# SurrogateModel and BootstrapSurrogateEnsemble
-
 Relevant source files
 
   * (src/quarryflow/evaluation.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
@@ -159,3 +154,4 @@ Both classes support standard `save` and `load` methods using `pickle`.
 These artifacts are typically stored in `artifacts/models/surrogate_ensemble.pkl` and are consumed by the `HybridAdaptivePolicy` during initialization.
 
 Sources: [src/quarryflow/model.py:92-121](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/model.py#L92-L121) [src/quarryflow/model.py:206-230](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/model.py#L206-L230)
+

@@ -1,10 +1,5 @@
 # Testing
 
-Loading...
-
-
-# Testing
-
 Relevant source files
 
   * (tests/test_metrics.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py)
@@ -125,3 +120,4 @@ To execute the full test suite, run the following command from the project root:
 Individual test files can be run directly as scripts, as they include `unittest.main()` entry points [tests/test_simulator.py:68-69](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py#L68-L69)
 
 Sources: [tests/test_simulator.py:1-69](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py#L1-L69) [tests/test_policy.py:1-56](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py#L1-L56) [tests/test_metrics.py:1-28](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py#L1-L28)
+

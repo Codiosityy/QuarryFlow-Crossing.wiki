@@ -1,10 +1,5 @@
 # Dashboard Data Layer and Reporting
 
-Loading...
-
-
-# Dashboard Data Layer and Reporting
-
 Relevant source files
 
   * (scripts/build_judge_packet.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
@@ -165,3 +160,4 @@ Entity| Source File| Description
 `summarize_results`| `reporting.py`| Dictionary containing gains, headlines, and scenario context.  
   
 **Sources:** [src/quarryflow/dashboard_data.py:63-132](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L63-L132) [src/quarryflow/reporting.py:45-106](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/reporting.py#L45-L106)
+

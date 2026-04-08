@@ -1,10 +1,5 @@
 # Core Simulation Engine
 
-Loading...
-
-
-# Core Simulation Engine
-
 Relevant source files
 
   * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
@@ -16,7 +11,7 @@ Relevant source files
 
 The **Core Simulation Engine** is the foundational microsimulation layer of QuarryFlow Crossing. It models the complex, high-disorder dynamics of a railway crossing where vehicles do not follow strict lane discipline. The engine simulates individual vehicle physics, driver behavioral archetypes, and the temporal constraints imposed by railway barrier schedules.
 
-The engine is designed to be "pluggable," allowing different control policies to intervene during the "Clearance Phase" (the period immediately after a barrier opens) to manage the discharge of accumulated queues.
+The engine is designed to be "pluggable," allowing different control policies to intervene during the NODE["Clearance Phase (the period immediately after a barrier opens)"] to manage the discharge of accumulated queues.
 
 ### System Architecture Overview
 
@@ -98,3 +93,4 @@ Entity| Role| Key Fields
 
 
 **Sources:** [src/quarryflow/domain_types.py:51-160](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L51-L160) [src/quarryflow/simulator.py:161-210](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py#L161-L210)
+

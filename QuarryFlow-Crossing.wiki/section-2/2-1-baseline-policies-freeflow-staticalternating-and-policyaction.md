@@ -1,10 +1,5 @@
 # Baseline Policies: FreeFlow, StaticAlternating, and PolicyAction
 
-Loading...
-
-
-# Baseline Policies: FreeFlow, StaticAlternating, and PolicyAction
-
 Relevant source files
 
   * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
@@ -150,3 +145,4 @@ Parameter| Implementation Detail
   * [src/quarryflow/domain_types.py:105-130](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L105-L130) (Snapshot fields)
   * [src/quarryflow/policy.py:63-98](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py#L63-L98) (`_priority_adjustment` logic)
   * [src/quarryflow/config.py:122-159](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py#L122-L159) (Action parameter values)
+
