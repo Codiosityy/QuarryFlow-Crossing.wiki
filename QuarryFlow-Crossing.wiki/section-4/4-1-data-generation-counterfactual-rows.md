@@ -7,9 +7,9 @@ Loading...
 
 Relevant source files
 
-  * [scripts/generate_training_data.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_training_data.py)
-  * [src/quarryflow/evaluation.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
-  * [src/quarryflow/simulator.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py)
+  * (scripts/generate_training_data.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_training_data.py)
+  * (src/quarryflow/evaluation.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
+  * (src/quarryflow/simulator.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py)
 
 
 

@@ -8,9 +8,9 @@ Loading...
 Relevant source files
 
   * [README.md](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/README.md?plain=1)
-  * [app/streamlit_app.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
+  * (app/streamlit_app.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
   * [requirements.txt](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/requirements.txt)
-  * [scripts/run_baseline.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py)
+  * (scripts/run_baseline.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py)
 
 
 

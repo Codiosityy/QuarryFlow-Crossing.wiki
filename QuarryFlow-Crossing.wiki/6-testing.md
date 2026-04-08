@@ -7,9 +7,9 @@ Loading...
 
 Relevant source files
 
-  * [tests/test_metrics.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py)
-  * [tests/test_policy.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py)
-  * [tests/test_simulator.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py)
+  * (tests/test_metrics.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py)
+  * (tests/test_policy.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py)
+  * (tests/test_simulator.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py)
 
 
 
@@ -48,11 +48,7 @@ end
     TM -- "integrates" --> IS
     TM -- "compares" --> RCS
 ```
-
-
-"Testing Interaction Flow"
-
-
+NODE["Testing Interaction Flow"]
 Sources: [tests/test_simulator.py:10-13](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py#L10-L13) [tests/test_policy.py:10-15](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py#L10-L15) [tests/test_metrics.py:10-13](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py#L10-L13)
 
 * * *
@@ -118,11 +114,7 @@ end
  
    BSB -.-> BSB_C
 ```
-
-
-"Natural Language to Code Entity Mapping"
-
-
+NODE["Natural Language to Code Entity Mapping"]
 Sources: [tests/test_simulator.py18](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_simulator.py#L18-L18) [tests/test_policy.py51](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py#L51-L51) [tests/test_metrics.py21](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py#L21-L21) [tests/test_policy.py20](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_policy.py#L20-L20)
 
 ### Running Tests

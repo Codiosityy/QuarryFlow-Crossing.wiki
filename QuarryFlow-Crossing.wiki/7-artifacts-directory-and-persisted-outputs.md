@@ -7,10 +7,10 @@ Loading...
 
 Relevant source files
 
-  * [scripts/build_judge_packet.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
-  * [scripts/evaluate_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
-  * [scripts/generate_pitch_report.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_pitch_report.py)
-  * [scripts/train_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
+  * (scripts/build_judge_packet.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
+  * (scripts/evaluate_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
+  * (scripts/generate_pitch_report.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_pitch_report.py)
+  * (scripts/train_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
 
 
 
@@ -169,3 +169,4 @@ end
  
    E1 -.-> Reporter
 ```
+

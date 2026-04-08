@@ -7,7 +7,7 @@ Loading...
 
 Relevant source files
 
-  * [app/style.css](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css)
+  * (app/style.css)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css)
 
 
 

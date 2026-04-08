@@ -7,9 +7,9 @@ Loading...
 
 Relevant source files
 
-  * [src/quarryflow/config.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
-  * [src/quarryflow/domain_types.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
-  * [src/quarryflow/policy.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py)
+  * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
+  * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
+  * (src/quarryflow/policy.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py)
 
 
 
@@ -120,7 +120,7 @@ For details, see [HybridAdaptivePolicy: Surrogate + LinUCB + Safety Shield](sect
 
 ### Policy Configuration and Rewards
 
-All adaptive decisions are governed by the `AdaptivePolicyConfig`. This class defines the "reward function" [src/quarryflow/domain_types.py:212-228](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L212-L228) used to score actions.
+All adaptive decisions are governed by the `AdaptivePolicyConfig`. This class defines the NODE["reward function (src/quarryflow/domain_types.py:212-228)"](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L212-L228) used to score actions.
 
 **Reward Scoring Weights**
 

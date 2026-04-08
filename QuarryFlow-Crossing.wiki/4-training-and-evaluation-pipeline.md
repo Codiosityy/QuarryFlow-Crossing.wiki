@@ -7,11 +7,11 @@ Loading...
 
 Relevant source files
 
-  * [scripts/evaluate_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
-  * [scripts/generate_training_data.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_training_data.py)
-  * [scripts/train_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
-  * [scripts/train_surrogate.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_surrogate.py)
-  * [src/quarryflow/evaluation.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
+  * (scripts/evaluate_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
+  * (scripts/generate_training_data.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_training_data.py)
+  * (scripts/train_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
+  * (scripts/train_surrogate.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_surrogate.py)
+  * (src/quarryflow/evaluation.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
 
 
 
@@ -94,7 +94,7 @@ The training process involves two distinct learning tasks: supervised learning f
 
 
 
-For details, see [Surrogate Training: train_surrogate.py and train_hybrid_controller.py](section-4/4-2-surrogate-training-train_surrogatepy-and-train_hybrid_controllerpy.md).
+For details, see (Surrogate Training: train_surrogate.py and train_hybrid_controller.py)(section-4/4-2-surrogate-training-train_surrogatepy-and-train_hybrid_controllerpy.md).
 
 **Sources:** [scripts/train_hybrid_controller.py:77-144](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py#L77-L144) [src/quarryflow/evaluation.py:19-27](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py#L19-L27) [scripts/train_hybrid_controller.py:165-195](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py#L165-L195)
 

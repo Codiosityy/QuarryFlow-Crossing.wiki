@@ -7,10 +7,10 @@ Loading...
 
 Relevant source files
 
-  * [scripts/compare_policies.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/compare_policies.py)
-  * [scripts/evaluate_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
-  * [scripts/run_baseline.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py)
-  * [src/quarryflow/evaluation.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
+  * (scripts/compare_policies.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/compare_policies.py)
+  * (scripts/evaluate_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py)
+  * (scripts/run_baseline.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py)
+  * (src/quarryflow/evaluation.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
 
 
 
@@ -67,10 +67,7 @@ Entity| Code Symbol
 **Bandit Controller**| `LinUCBResidual`  
 **Evaluation Engine**| `evaluate_policy_suite`  
 **Result Storage**| `validation_episode_rows.csv`  
-  
-"Evaluation Data Flow"
-
-
+NODE["Evaluation Data Flow"]
 **Sources:**
 
   * [scripts/evaluate_hybrid_controller.py:18-56](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/evaluate_hybrid_controller.py#L18-L56)
@@ -117,14 +114,11 @@ The script maps string arguments (`free`, `alternating`, `adaptive`) to their re
 
 System Concept| Code Implementation  
 ---|---  
-**Simulator Instance**| `RailwayCrossingSimulator` [src/quarryflow/simulator.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py)  
+**Simulator Instance**| `RailwayCrossingSimulator` (src/quarryflow/simulator.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/simulator.py)  
 **Policy Selection**| `POLICIES` map [scripts/run_baseline.py:16-20](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py#L16-L20)  
-**Scenario Factory**| `build_scenario` [src/quarryflow/scenarios.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py)  
-**Output Metrics**| `EpisodeMetrics.to_dict()` [src/quarryflow/domain_types.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)  
-  
-"Baseline Execution Logic"
-
-
+**Scenario Factory**| `build_scenario` (src/quarryflow/scenarios.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py)  
+**Output Metrics**| `EpisodeMetrics.to_dict()` (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)  
+NODE["Baseline Execution Logic"]
 **Sources:**
 
   * [scripts/run_baseline.py:1-37](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/run_baseline.py#L1-L37)

@@ -7,8 +7,8 @@ Loading...
 
 Relevant source files
 
-  * [src/quarryflow/metrics.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py)
-  * [tests/test_metrics.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py)
+  * (src/quarryflow/metrics.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py)
+  * (tests/test_metrics.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py)
 
 
 
@@ -58,10 +58,7 @@ M2 -- "candidate arg" --> FUNC
 
 
 The following diagram illustrates how raw simulation data is transformed into the improvement metrics validated by the tests.
-
-"Metrics Calculation Data Flow"
-
-
+NODE["Metrics Calculation Data Flow"]
 Sources: [src/quarryflow/metrics.py:29-64](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L29-L64) [tests/test_metrics.py:17-25](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/tests/test_metrics.py#L17-L25)
 
 ## Common Test Patterns
@@ -104,10 +101,5 @@ The improvements are calculated such that a positive value always indicates a "b
 
   * **Reduction Metrics** (Waiting time, congestion, fuel): `(old - new) / old * 100.0` [src/quarryflow/metrics.py36](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L36-L36)
   * **Increase Metrics** (Throughput): `(candidate - baseline) / baseline * 100.0` [src/quarryflow/metrics.py46](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L46-L46)
-
-
-
-"Metric Transformation Logic"
-
-
+NODE["Metric Transformation Logic"]
 Sources: [src/quarryflow/metrics.py:29-64](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/metrics.py#L29-L64)

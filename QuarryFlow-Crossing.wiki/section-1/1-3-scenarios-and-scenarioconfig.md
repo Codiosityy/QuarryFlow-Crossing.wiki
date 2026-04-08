@@ -7,9 +7,9 @@ Loading...
 
 Relevant source files
 
-  * [src/quarryflow/config.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
-  * [src/quarryflow/domain_types.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
-  * [src/quarryflow/scenarios.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py)
+  * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
+  * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
+  * (src/quarryflow/scenarios.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py)
 
 
 
@@ -80,10 +80,7 @@ Preset Name| Arrival Rate (L/R)| Closure Schedule| Complexity
 The following diagram illustrates how natural language scenario requirements are transformed into code entities and eventually consumed by the `RailwayCrossingSimulator`.
 
 ### Scenario Construction Flow
-
-"Preset Selection to Simulator Injection"
-
-
+NODE["Preset Selection to Simulator Injection"]
 **Sources:** [src/quarryflow/scenarios.py:9-133](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py#L9-L133) [src/quarryflow/domain_types.py:51-68](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L51-L68)
 
 ## Behavioral Distributions
@@ -150,8 +147,5 @@ end
 ### Behavioral Entity Mapping
 
 The following diagram bridges the high-level configuration to the specific behavioral specs defined in the engine.
-
-"Config to Behavioral Specification Mapping"
-
-
+NODE["Config to Behavioral Specification Mapping"]
 **Sources:** [src/quarryflow/config.py:6-119](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py#L6-L119) [src/quarryflow/domain_types.py:12-37](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py#L12-L37) [src/quarryflow/scenarios.py:114-127](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/scenarios.py#L114-L127)

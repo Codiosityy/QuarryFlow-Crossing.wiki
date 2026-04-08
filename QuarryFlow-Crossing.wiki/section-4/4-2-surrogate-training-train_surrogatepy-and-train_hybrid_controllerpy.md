@@ -7,10 +7,10 @@ Loading...
 
 Relevant source files
 
-  * [scripts/train_hybrid_controller.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
-  * [scripts/train_surrogate.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_surrogate.py)
-  * [src/quarryflow/evaluation.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
-  * [src/quarryflow/model.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/model.py)
+  * (scripts/train_hybrid_controller.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_hybrid_controller.py)
+  * (scripts/train_surrogate.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/train_surrogate.py)
+  * (src/quarryflow/evaluation.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/evaluation.py)
+  * (src/quarryflow/model.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/model.py)
 
 
 

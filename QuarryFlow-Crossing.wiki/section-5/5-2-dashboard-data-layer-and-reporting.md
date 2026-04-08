@@ -7,10 +7,10 @@ Loading...
 
 Relevant source files
 
-  * [scripts/build_judge_packet.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
-  * [scripts/generate_pitch_report.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_pitch_report.py)
-  * [src/quarryflow/dashboard_data.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py)
-  * [src/quarryflow/reporting.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/reporting.py)
+  * (scripts/build_judge_packet.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py)
+  * (scripts/generate_pitch_report.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_pitch_report.py)
+  * (src/quarryflow/dashboard_data.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py)
+  * (src/quarryflow/reporting.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/reporting.py)
 
 
 
@@ -38,7 +38,7 @@ To support the various tabs in the dashboard, `dashboard_data.py` provides speci
 Function| Input| Output Description  
 ---|---|---  
 `comparison_frame`| `results` dict| High-level metrics (throughput, delay) across all policies [src/quarryflow/dashboard_data.py:63-64](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L63-L64)  
-`improvement_frame`| `results` dict| Percentage improvements of policies relative to "Free Flow" [src/quarryflow/dashboard_data.py:67-76](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L67-L76)  
+`improvement_frame`| `results` dict| Percentage improvements of policies relative to NODE["Free Flow (src/quarryflow/dashboard_data.py:67-76)"](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L67-L76)  
 `history_frame`| `SimulationResult`| Time-series of state variables (disorder, occupancy, etc.) [src/quarryflow/dashboard_data.py:79-80](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L79-L80)  
 `vehicle_frame`| `SimulationResult`, `time`| Snapshot of all vehicle positions/types at a specific timestep [src/quarryflow/dashboard_data.py:83-88](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L83-L88)  
 `action_summary_frame`| `SimulationResult`| Aggregated counts and percentages of release actions taken [src/quarryflow/dashboard_data.py:95-108](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L95-L108)  
@@ -82,10 +82,7 @@ Two CLI scripts allow for generating reports outside of the Streamlit environmen
 The following diagram illustrates how raw simulation data is processed into structured reports.
 
 ### Narrative and Data Synthesis
-
-"The reporting layer transforms numeric EpisodeMetrics into comparative DataFrames and eventually into Markdown narratives."
-
-
+NODE["The reporting layer transforms numeric EpisodeMetrics into comparative DataFrames and eventually into Markdown narratives."]
 **Sources:** [src/quarryflow/dashboard_data.py:16-128](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L16-L128) [src/quarryflow/reporting.py:45-205](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/reporting.py#L45-L205)
 
 ```mermaid
@@ -155,10 +152,7 @@ end
 
 
 ### CLI to Dashboard Data Mapping
-
-"User commands in the terminal trigger the dashboard data layer to orchestrate simulation and reporting."
-
-
+NODE["User commands in the terminal trigger the dashboard data layer to orchestrate simulation and reporting."]
 **Sources:** [scripts/generate_pitch_report.py:41-65](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/generate_pitch_report.py#L41-L65) [scripts/build_judge_packet.py:32-51](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/scripts/build_judge_packet.py#L32-L51) [src/quarryflow/dashboard_data.py:16-60](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/dashboard_data.py#L16-L60)
 
 ## Summary of Key Data Entities

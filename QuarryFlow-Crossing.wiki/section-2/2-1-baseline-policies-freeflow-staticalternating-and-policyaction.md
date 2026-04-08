@@ -7,9 +7,9 @@ Loading...
 
 Relevant source files
 
-  * [src/quarryflow/config.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
-  * [src/quarryflow/domain_types.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
-  * [src/quarryflow/policy.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py)
+  * (src/quarryflow/config.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/config.py)
+  * (src/quarryflow/domain_types.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/domain_types.py)
+  * (src/quarryflow/policy.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/src/quarryflow/policy.py)
 
 
 
@@ -79,10 +79,7 @@ A generic wrapper used to force the simulator to use a specific action by name. 
 The following diagram illustrates how the `PolicyAction` parameters are consumed by the simulation logic to influence vehicle behavior.
 
 ### Diagram: From Policy Definition to Simulation Impact
-
-"This diagram maps the PolicyAction attributes to the physical constraints enforced in the RailwayCrossingSimulator."
-
-
+NODE["This diagram maps the PolicyAction attributes to the physical constraints enforced in the RailwayCrossingSimulator."]
 **Sources:**
 
 ```mermaid

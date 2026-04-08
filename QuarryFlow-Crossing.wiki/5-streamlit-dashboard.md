@@ -7,8 +7,8 @@ Loading...
 
 Relevant source files
 
-  * [app/streamlit_app.py](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
-  * [app/style.css](https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css)
+  * (app/streamlit_app.py)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/streamlit_app.py)
+  * (app/style.css)(https://github.com/Codiosityy/QuarryFlow-Crossing/blob/0a221d16/app/style.css)
 
 
 
